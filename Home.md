@@ -1,3 +1,5 @@
-Welcome to the ExcellenTea wiki!
+Welcome to the Excellentea wiki!
 
-**Work in progress!!**
+# Hardware
+
+# Software
