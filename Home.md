@@ -1,5 +1,7 @@
 Welcome to the Excellentea wiki!
 
+This wiki provides a description of the hardware and software characteristics behind the RaspberryPi-powered tea maker `Excellentea'.  
+
 ## Hardware
 
 # Main body
