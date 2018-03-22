@@ -7,3 +7,5 @@ This wiki provides a description of the hardware and software characteristics be
 ## [Hardware](https://github.com/GlasgowTeam3RTEP/Excellentea/wiki/Main-Body)
 
 ## [Software](https://github.com/GlasgowTeam3RTEP/Excellentea/wiki/Software)
+
+## [RPI Configuration](https://github.com/GlasgowTeam3RTEP/Excellentea/wiki/RPIConfiguration)
