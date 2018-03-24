@@ -21,7 +21,9 @@ The hardware required for this project include electronic components for circuit
 - 2 N-channel logic-level MOSFET (FQP30N06L)
 - MOSFET heat sink (507222B00000G)
 
-The circuit schematics can be found here: 
+Circuit schematic: 
+
+![](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Schematics/Schematics.png) 
 
 # Body components: 
 - 2 side panels
