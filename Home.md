@@ -33,7 +33,17 @@ Circuit schematic:
 - 4 cover panels used for top and bottom (one includes a cut for the tea strainer)
 - 1 motor shaft (3D printed) 
 
-All parts were designed in Solidworks. Unless otherwise stated they were laser cut and made of perspex. The 3D printed component is made of PLA. The engineering drawings can be found here:   
+All parts were designed in Solidworks. Unless otherwise stated they were laser cut and made of perspex. The 3D printed component is made of PLA. 
+
+Engineering drawing  of 3D printed part: 
+
+https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/3D_printed_part.PDF 
+
+
+Engineering drawing of laser-cut parts:
+
+https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/Laser_cut.PDF 
+
  
 
 ## [Software](https://github.com/GlasgowTeam3RTEP/Excellentea/wiki/Software)
