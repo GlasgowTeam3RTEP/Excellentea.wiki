@@ -33,7 +33,7 @@ Circuit schematic:
 - 4 cover panels used for top and bottom (one includes a cut for the tea strainer)
 - 1 motor shaft (3D printed) 
 
-All parts were designed in Solidworks. Unless otherwise stated they were laser cut and made of perspex. The 3D printed component is made of PLA. 
+All parts were designed in Solidworks. Unless otherwise stated they were laser cut and made of 3 mm sheet acrylic. The 3D printed component is made of PLA. 
 
 Engineering drawing  of 3D printed part: 
 
