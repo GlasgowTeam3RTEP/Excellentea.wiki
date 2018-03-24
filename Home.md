@@ -62,6 +62,7 @@ The web interface interacts with the RPI through the server. When the user activ
 
 The workflow is illustrated below: 
 
+https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Images/Program_flow.png
 
 
 
