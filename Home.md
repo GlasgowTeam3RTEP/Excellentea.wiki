@@ -54,6 +54,15 @@ https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/Laser
 The tea maker will be assessed whether it can successfully prepare tea within an acceptable time interval (<20 min), by following the brewing temperature and time for the selected type of tea. A good communication between the web interface and the machine should be established.  
 
 ## Data flow
-The data flow from the hardware to the web interface is illustrated in the "data flow" diagram found here: 
+The data flow from the hardware to the web interface is illustrated in the data flow diagram:
+
+https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Images/Dataflow.png
+
+The web interface interacts with the RPI through the server. When the user activates the web interface the RPI checks the input from the float switch to check whether there is water so that it prompts the user to proceed with parameter selection. Then the parameters are send from the web interface to the RPI which in turn activates the heating element. The digital temperature sensor communicates with the RPI using 1-wire communication protocol, sending information on the temperature of the water.
+
+The workflow is illustrated below: 
+
+
+
 
  
