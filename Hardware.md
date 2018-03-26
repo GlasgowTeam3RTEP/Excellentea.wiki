@@ -1,22 +1,26 @@
 The hardware required for this project include electronic components for circuit implementation and the components used to build the body of the tea maker. The main components required are listed below: 
 
-## Circuit components: 
-- 1 Raspberry PI microcontroller board (tested on version 3 Model B)
-- 1 Stepper motor (MIKROE-1530)
-- 1 Digital temperature sensor (ds18b20)
-- 12V DC power supply
-- 1 heating element (12V) (B004O8BGXE)
-- 1 tea infuser
-- 1 reed float sensor (59630)
-- 2 18-pin through hole socket (ED18DT)
-- 2 Darlington transistor array (ULN2803A)
-- LCD
-- 2 N-channel logic-level MOSFET (FQP30N06L)
+## Circuit components
+- Raspberry PI microcontroller board (tested on version 3 Model B)
+- Reed float sensor (59630)
+- Digital temperature sensor (ds18b20)
+- Heating element (12V) (B004O8BGXE)
+- Unipolar Stepper motor (MIKROE-1530)
+- 16x2 LCD (HD44780U controller)
+- I2C lcd backpack (MCP23008 expander)
+- Tea infuser
+- Darlington transistor array (ULN2803A)
+- N-channel logic-level MOSFET (FQP30N06L)
 - MOSFET heat sink (507222B00000G)
+- 4k7 Resistor
+- 10k Resistor
+- 12V DC power supply
 
-Circuit schematic: 
+The circuit schematic is given below. The 16x2 display is connected to the raspberry pi through an I2C backpack. The latter is powered by the 5V on-board output and communicates via the serial data (SDA) and serial clock (SCL) pins on the raspberry pi. The One-wire bus is pulled-up to 5V via a 4.7KOhms resistor and is connected to pin 7 on the pi. The _float sensor_, being a mere switch, is connected to the board through a 10KOhm pull-up resistor. The 12V heating element is switched on and off with a logic-level MOSFET and finally, the stepper motor is controlled with a Darlington transistor array. 
 
-![](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Schematics/Schematics.png) 
+![Circuit schematics](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Schematics/Schematics.png) 
+
+A custom PCB can be printed from the files found [here](https://github.com/GlasgowTeam3RTEP/Excellentea/tree/master/Schematics) according to the schematic above.
 
 ## Body components: 
 - 2 side panels
