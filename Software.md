@@ -1,4 +1,3 @@
-## Software
 The full software documentation can be found [here](https://glasgowteam3rtep.github.io/Excellentea/).
 
 A brief description of the behaviour is as follows. The program consists of two threads. The first one (LocalThread) is responsible for the local control of sensors and actuators while the second (WebThread) ensures the communication with a PHP web interface hosted on an Apache web server. 
