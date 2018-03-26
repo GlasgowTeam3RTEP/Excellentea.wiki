@@ -30,10 +30,10 @@ All parts were designed in Solidworks. Unless otherwise stated they were laser c
 
 Engineering drawing  of 3D printed part: 
 
-https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/3D_printed_part.PDF 
+![Stepper 3d print](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/3D_printed_part.png )
 
 Engineering drawing of laser-cut parts:
 
-https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/Laser_cut.PDF 
+![Laser cuttting pattern](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/Laser_cut.png )
 
  
