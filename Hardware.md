@@ -1,8 +1,6 @@
-# Hardware
-
 The hardware required for this project include electronic components for circuit implementation and the components used to build the body of the tea maker. The main components required are listed below: 
 
-# Circuit components: 
+## Circuit components: 
 - 1 Raspberry PI microcontroller board (tested on version 3 Model B)
 - 1 Stepper motor (MIKROE-1530)
 - 1 Digital temperature sensor (ds18b20)
@@ -20,7 +18,7 @@ Circuit schematic:
 
 ![](https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/Schematics/Schematics.png) 
 
-# Body components: 
+## Body components: 
 - 2 side panels
 - 1 back panel
 - 2 front panels (one of which includes a cut for the LCD)
@@ -33,7 +31,6 @@ All parts were designed in Solidworks. Unless otherwise stated they were laser c
 Engineering drawing  of 3D printed part: 
 
 https://github.com/GlasgowTeam3RTEP/Excellentea/blob/master/CAD%20drawings/3D_printed_part.PDF 
-
 
 Engineering drawing of laser-cut parts:
 
